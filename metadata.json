@@ -1,0 +1,8 @@
+{
+  "name": "Remix The Nawaabs — Royal Awadhi \u0026 Mughlai Dining",
+  "description": "Savour the Royal Journey of Awadh. Experience authentic Mughlai and Dum Pukht cuisine crafted by Chef Naved Patel in Tajganj, Agra — featuring signature dishes, interactive menu, guest reviews, online table reservations, and live directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

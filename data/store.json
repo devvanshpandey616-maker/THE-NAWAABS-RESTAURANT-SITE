@@ -1,0 +1,118 @@
+{
+  "reviews": [
+    {
+      "id": "rev-1",
+      "author": "Nishi Mansuri",
+      "role": "Local Guide · 31 reviews",
+      "rating": 5,
+      "dateLabel": "3 weeks ago",
+      "dishTried": "Shami Kebabs & Prawns Biryani",
+      "comment": "Had a wonderful dining experience at The Nawaabs, Agra! We tried the Shami Kebabs, Prawns Biryani, along with chicken and mutton dishes. The food was flavourful and beautifully presented, with a lovely royal-inspired ambience.",
+      "source": "Google Review",
+      "createdAt": "2026-11-27T18:00:00.000Z"
+    },
+    {
+      "id": "rev-2",
+      "author": "Abhishek Singh",
+      "role": "Local Guide · 133 reviews",
+      "rating": 5,
+      "dateLabel": "1 month ago",
+      "dishTried": "Kali Mirch Chicken & Murgh Changezi",
+      "comment": "Excellent service, the staff is very professional and made excellent recommendations. The pepper chicken and chicken changezi are a must must try. Afghani chicken is too good. Everything goes great with the tandoori roti.",
+      "source": "Google Review",
+      "createdAt": "2026-11-18T19:00:00.000Z"
+    },
+    {
+      "id": "rev-3",
+      "author": "Jasmine Singh",
+      "role": "Local Guide · 34 reviews",
+      "rating": 5,
+      "dateLabel": "2 months ago",
+      "dishTried": "Tundey Kebab & Mutton Tawa",
+      "comment": "We tried the tundey kebab, dynamite prawns, Tawa mutton, and tawa parantha and all the dishes were excellent. The mutton was extremely soft, fell off the bone, and richly seasoned without being overpowering.",
+      "source": "Google Review",
+      "createdAt": "2026-10-18T20:00:00.000Z"
+    },
+    {
+      "id": "rev-4",
+      "author": "Chirag",
+      "role": "Local Guide · 418 reviews",
+      "rating": 5,
+      "dateLabel": "9 months ago",
+      "dishTried": "Mutton Seekh Kebab & Mutton Biryani",
+      "comment": "The Mutton Seekh Kebabs here are a revelation—perfectly seasoned, smoky, and melt-in-your-mouth tender. But the real star was the Mutton Biryani; the meat was succulent, rice incredibly fragrant, and spice balance spot on.",
+      "source": "Google Review",
+      "createdAt": "2026-03-18T20:30:00.000Z"
+    },
+    {
+      "id": "rev-5",
+      "author": "Hannah Lewandowski",
+      "role": "Local Guide · 50 reviews",
+      "rating": 5,
+      "dateLabel": "1 month ago",
+      "dishTried": "Chef Recommended Spread",
+      "comment": "Exceptional service provided by the staff. The waiters helped us with food selection and which breads would complement our choice. Delicious, served attentively, and very reasonably priced.",
+      "source": "Google Review",
+      "createdAt": "2026-11-15T19:15:00.000Z"
+    },
+    {
+      "id": "rev-6",
+      "author": "Khushbu Kumari",
+      "role": "Local Guide · 108 reviews",
+      "rating": 5,
+      "dateLabel": "5 months ago",
+      "dishTried": "Biryani & Galouti Kebabs",
+      "comment": "Nawaabs in Agra is a total gem, especially if you are craving seriously good biryani. Their biryani is on point—flavorful, aromatic, hits all the right notes. And the galouti kebabs are unbelievably smooth.",
+      "source": "Google Review",
+      "createdAt": "2026-07-18T21:00:00.000Z"
+    },
+    {
+      "id": "rev-7",
+      "author": "Tereza Grebenarova",
+      "role": "Local Guide · 169 reviews",
+      "rating": 5,
+      "dateLabel": "5 months ago",
+      "dishTried": "Indian & Mocktail Selection",
+      "comment": "The place is very beautiful and stylish, staff is very nice and professional. Huge variety of Indian veg and non-veg options, plus Asian dishes and great mocktails. Everything was awesome!",
+      "source": "Google Review",
+      "createdAt": "2026-07-12T18:30:00.000Z"
+    },
+    {
+      "id": "rev-8",
+      "author": "Shayna Ward",
+      "role": "Local Guide · 24 reviews",
+      "rating": 5,
+      "dateLabel": "1 month ago",
+      "dishTried": "Paneer Pasanda & Garlic Naan",
+      "comment": "Beautiful food! We had the Paneer Pasanda, rice, and a couple of different naan breads. Very friendly, efficient service and generous portion sizes.",
+      "source": "Google Review",
+      "createdAt": "2026-11-12T13:30:00.000Z"
+    }
+  ],
+  "reservations": [],
+  "orders": [
+    {
+      "orderCode": "ORD-2900",
+      "customerName": "Devansh Pandey",
+      "phone": "09105577317",
+      "orderType": "Dine-in Pre-order",
+      "notes": "",
+      "items": [
+        {
+          "key": "sig-mutton-tundey::8 pieces",
+          "id": "sig-mutton-tundey",
+          "name": "Mutton Tundey Kebab",
+          "variant": "8 pieces",
+          "price": 449,
+          "diet": "non-veg",
+          "quantity": 1
+        }
+      ],
+      "subtotal": 449,
+      "serviceCharge": 22,
+      "gst": 24,
+      "total": 495,
+      "createdAt": "2026-12-19T06:31:57.527Z"
+    }
+  ]
+}

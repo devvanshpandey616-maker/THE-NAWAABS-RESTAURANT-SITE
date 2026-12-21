@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon-950: #150507;
+  --color-maroon-900: #1f080b;
+  --color-maroon-800: #310d12;
+  --color-maroon-700: #49131b;
+  --color-maroon-600: #631b25;
+  --color-gold-300: #f6e29c;
+  --color-gold-400: #e5c358;
+  --color-gold-500: #d4af37;
+  --color-gold-600: #b08b22;
+  --color-ivory-50: #fcf8ef;
+  --color-ivory-100: #f7eedb;
+  --color-ivory-200: #ede0c4;
+  --font-serif-royal: "Cormorant Garamond", Georgia, serif;
+  --font-sans-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-carousel-display: "Dela Gothic One", "Cormorant Garamond", sans-serif;
+  --font-carousel-ui: "Archivo", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --royal-bg: #1b070a;
+  --royal-surface: #280b10;
+  --royal-gold: #d4af37;
+  --royal-gold-soft: #f2d98b;
+  --royal-ivory: #fbf3e4;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans-body);
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  background-color: var(--royal-bg);
+  color: var(--royal-ivory);
+}
+
+.font-royal {
+  font-family: var(--font-serif-royal);
+}
+
+.font-body {
+  font-family: var(--font-sans-body);
+}
+
+.font-carousel-title {
+  font-family: var(--font-carousel-display);
+}
+
+.font-carousel-sans {
+  font-family: var(--font-carousel-ui);
+}
+
+/* Subtle Mughlai diamond lattice overlay */
+.mughal-jaali {
+  background-image:
+    radial-gradient(circle at 24px 24px, rgba(212, 175, 55, 0.08) 1.5px, transparent 1.6px),
+    linear-gradient(45deg, transparent 48%, rgba(212, 175, 55, 0.05) 49%, rgba(212, 175, 55, 0.05) 51%, transparent 52%),
+    linear-gradient(-45deg, transparent 48%, rgba(212, 175, 55, 0.05) 49%, rgba(212, 175, 55, 0.05) 51%, transparent 52%);
+  background-size: 48px 48px;
+}
+
+/* Soft ivory parchment texture for menu section */
+.ivory-parchment {
+  background-color: #faf2e3;
+  background-image: radial-gradient(rgba(99, 27, 37, 0.04) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+/* Repeating wavy SVG pattern for the Signature Lazy-Susan Carousel */
+.carousel-waves {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='28' viewBox='0 0 120 28'%3E%3Cpath d='M0 14 C 15 4, 30 4, 45 14 S 75 24, 90 14 S 112 6, 120 14' fill='none' stroke='rgba(246,227,180,0.13)' stroke-width='1.15'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: calc(120 * var(--u, 1px)) calc(28 * var(--u, 1px));
+}
+
+/* Scroll reveal utility */
+@keyframes royalFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-up {
+  animation: royalFadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Subtle metallic gold text gradient */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #fff0b8 0%, #e5c358 38%, #c59624 72%, #f4dd8e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Hide scrollbars cleanly for horizontal category rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Virtual Menu Card folio page-turn & illuminated ribbon motion */
+@keyframes folioPageTurn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.992);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.folio-turn {
+  animation: folioPageTurn 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.folio-sheet {
+  background-color: #fbf3e3;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(212, 175, 55, 0.14) 0%, transparent 55%),
+    radial-gradient(rgba(90, 19, 32, 0.045) 1px, transparent 0);
+  background-size: 100% 100%, 26px 26px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal-up,
+  .folio-turn {
+    animation: none;
+  }
+}
